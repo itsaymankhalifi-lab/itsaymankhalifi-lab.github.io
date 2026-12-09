@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayman Khalifi Portfolio</title>
+<meta name="claude:search" content="A one-page portfolio of AI-made ad creatives and social media campaign results. Visitors watch short vertical ad videos, browse AI product visuals, and read a lead-generation case study with its numbers. Dark showreel layout, like a creative's reel page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident creative, numbers stated plainly
+   IDEA: a showreel, the work plays like a phone feed
+   PICTURE: a fan of vertical ad videos in the first screen
+   COLOUR and TYPE: near-black, paper white, one red-orange accent; Archivo + Inter
+   LAYOUT: hero with reel, proof numbers, case study, video grid, image grid, tools, contact */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4f1,#0f0f10);--card:light-dark(#ffffff,#1a1a1c);--ink:light-dark(#141414,#f3f1ee);--mute:light-dark(#5d5a56,#a9a5a0);--line:light-dark(#e2ded8,#2a2a2d);--acc:#ff4d2e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:800}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:10px 0 0}
+a{color:inherit}
+video,img{display:block;width:100%;border-radius:14px;background:#000}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.me{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--acc);margin-bottom:18px}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:800}
+.role{font-size:clamp(18px,2vw,22px);font-weight:600;margin-top:12px}
+.role b{color:var(--acc)}
+.contact{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;color:var(--mute);font-size:15px}
+.reel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:center}
+.reel video{aspect-ratio:9/16;object-fit:cover;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.reel video:nth-child(2){transform:translateY(-18px)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.reel video:nth-child(2){transform:none}}
+</style>
+<header class="band"><div class="wrap hero">
+  <div>
+    <img class="me" src="media/ayman.jpg" alt="Ayman Khalifi">
+    <h1>Ayman Khalifi</h1>
+    <p class="role">Social Media Manager &amp; <b>AI Content Creator</b></p>
+    <p class="lead">I plan content, make ad visuals and videos with AI tools, edit them for short-form, run them on Meta and TikTok, and track what works. Running ads since 2022 in Morocco, Central and West Africa, and Belgium.</p>
+    <div class="contact"><span>Tanger, Morocco</span><span>itsaymankhalifi@gmail.com</span><span>06 89 79 73 05</span><a href="https://linkedin.com/in/ayman-khalifi">LinkedIn</a><a href="cv.pdf">Download CV (PDF)</a></div>
+  </div>
+  <div class="reel">
+    <video src="media/claudia.mp4" poster="media/claudia.jpg" muted loop playsinline autoplay preload="metadata"></video>
+    <video src="media/eelhoe.mp4" poster="media/eelhoe.jpg" muted loop playsinline autoplay preload="metadata"></video>
+    <video src="media/busyboard.mp4" poster="media/busyboard.jpg" muted loop playsinline autoplay preload="metadata"></video>
+  </div>
+</div></header>
+
+<style>
+.stats{background:var(--acc);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.stat b{display:block;font:800 clamp(30px,4vw,46px)/1 Archivo,sans-serif}
+.stat span{display:block;margin-top:8px;font-size:15px;opacity:.92}
+@media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band stats"><div class="wrap">
+  <div class="stat"><b>$60k+</b><span>total ad spend managed on Meta and TikTok</span></div>
+  <div class="stat"><b>768</b><span>leads in 10 days for Ar Visa OK</span></div>
+  <div class="stat"><b>$0.07</b><span>best cost per lead (market: $1.50&ndash;$5)</span></div>
+  <div class="stat"><b>58%</b><span>hook rate on an AI story ad in Belgium</span></div>
+</div></section>
+
+<style>
+.case{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,3vw,40px);margin-top:28px;align-items:start}
+.case video{aspect-ratio:9/16;object-fit:cover;max-height:620px}
+.steps{margin:0;padding-left:20px}.steps li{margin-bottom:10px}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.shots img{border:1px solid var(--line);background:#fff}
+@media(max-width:760px){.case{grid-template-columns:minmax(0,1fr)}.case video{max-height:none}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>Case study: 768 leads in 10 days for a study-abroad agency</h2>
+  <p class="lead">Ar Visa OK wanted Moroccan students interested in studying in France. I ran the content and the ads end to end.</p>
+  <div class="case">
+    <video src="media/arvisa.mp4" poster="media/arvisa.jpg" controls playsinline preload="none"></video>
+    <div>
+      <ol class="steps">
+        <li><strong>Planned the content.</strong> Told the team which videos and carousels to record, then kept the formats that brought leads.</li>
+        <li><strong>Made the visuals with AI.</strong> Static ads built with Gemini for the carousel and image tests.</li>
+        <li><strong>Ran Meta lead ads.</strong> 768 leads in 10 days for $94, an average of $0.12 per lead. The best video hit $0.07.</li>
+        <li><strong>Reported every day.</strong> Leads, cost per lead, hook and hold rates, and a warning to refresh creatives when frequency passed 2.</li>
+      </ol>
+      <div class="shots">
+        <img src="media/img9.jpg" alt="Ar Visa ad: think you're not eligible for France?" loading="lazy">
+        <img src="media/img10.jpg" alt="Ar Visa ad: discover your options in France" loading="lazy">
+      </div>
+      <img src="media/arvisa-report.jpg" alt="10-day campaign report: 768 leads, $94.24 spent, $0.123 average cost per lead" loading="lazy" style="margin-top:12px;border:1px solid var(--line)">
+    </div>
+  </div>
+</div></section>
+
+<style>
+.cod{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.cod div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.cod b{display:block;font:800 clamp(26px,3vw,36px)/1 Archivo,sans-serif;color:var(--acc)}
+.cod span{display:block;margin-top:8px;color:var(--mute);font-size:15px}
+@media(max-width:760px){.cod{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>E-commerce results: cash-on-delivery in Africa</h2>
+  <p class="lead">My own stores, selling physical products with Meta ads and cash on delivery. I made the ads, ran the campaigns and followed every order from confirmation to delivery.</p>
+  <div class="cod">
+    <div><b>250+</b><span>units sold in Guinea in 2023</span></div>
+    <div><b>174</b><span>orders delivered and paid in 6 weeks (Oct&ndash;Dec 2023), 25.8M GNF collected</span></div>
+    <div><b>$0.28</b><span>cost per purchase on a Meta campaign: 57 sales for $15.95, $0.03 per click</span></div>
+    <div><b>78&ndash;86%</b><span>order confirmation rate in Guinea and Gabon</span></div>
+  </div>
+</div></section>
+
+<style>
+.vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.vids figure{margin:0}
+.vids video{aspect-ratio:9/16;object-fit:cover}
+.vids .wide{grid-column:span 2}.vids .wide video{aspect-ratio:16/10}
+figcaption{margin-top:10px;font-size:15px}figcaption b{display:block;font-weight:600}figcaption span{color:var(--mute)}
+@media(max-width:760px){.vids{grid-template-columns:repeat(2,minmax(0,1fr))}.vids .wide{grid-column:span 2}}
+@media(max-width:480px){.vids{grid-template-columns:minmax(0,1fr)}.vids .wide{grid-column:auto}}
+</style>
+<section class="band" style="background:var(--card)"><div class="wrap">
+  <h2>AI video ads</h2>
+  <p class="lead">Short-form ads I scripted, generated and edited myself, for e-commerce and service brands, all made with free AI plans. Tap to play with sound.</p>
+  <div class="vids" id="vids"></div>
+</div></section>
+
+<style>
+.imgs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:28px}
+.imgs img{aspect-ratio:4/5;object-fit:cover}
+@media(max-width:760px){.imgs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>AI product visuals</h2>
+  <p class="lead">Static ads for feed and stories, made with AI image tools and finished in Canva.</p>
+  <div class="imgs" id="imgs"></div>
+</div></section>
+
+<style>
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.tool h3{font-size:19px;margin-bottom:8px}.tool p{margin:0;color:var(--mute)}
+@media(max-width:760px){.tools{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>Tools I use</h2>
+  <div class="tools">
+    <div class="tool"><h3>AI images</h3><p>Midjourney, ChatGPT Images, Gemini (Nano Banana), Flux</p></div>
+    <div class="tool"><h3>AI video</h3><p>Higgsfield, Kling, Veo, Sora, Runway, Hailuo</p></div>
+    <div class="tool"><h3>Voice and avatars</h3><p>ElevenLabs, HeyGen, Arcads</p></div>
+    <div class="tool"><h3>Editing</h3><p>CapCut, Canva, Remotion for code-built videos</p></div>
+    <div class="tool"><h3>Platforms</h3><p>Meta Business Suite, Meta Ads Manager, TikTok Ads Manager</p></div>
+    <div class="tool"><h3>Planning and reporting</h3><p>Content calendars, scheduled posts, daily reports on cost per lead, CTR, hook and hold rates</p></div>
+  </div>
+</div></section>
+
+<style>
+.end{background:var(--ink);color:var(--bg);text-align:center}
+.end p{margin:12px auto 0;max-width:60ch;opacity:.8}
+</style>
+<footer class="band end"><div class="wrap">
+  <h2>Let's work together</h2>
+  <p>itsaymankhalifi@gmail.com &middot; 06 89 79 73 05 &middot; Tanger, Morocco</p>
+</div></footer>
+
+<script>
+{
+const vids=[
+ ['eelhoe','EELHOE soap','Before/after ad with AI voiceover'],
+ ['shaver','Electric shaver','UGC-style ad made with AI'],
+ ['claudia','AquaVlot, Belgium','Story ad: 58% hook rate, 43% hold rate'],
+ ['busyboard','Petit Baobab, DR Congo','Kids’ toy ad, built in code with Remotion']
+];
+document.getElementById('vids').innerHTML=vids.map(([f,t,d,w])=>`<figure class="${w||''}"><video src="media/${f}.mp4" poster="media/${f}.jpg" controls playsinline preload="none"></video><figcaption><b>${t}</b><span>${d}</span></figcaption></figure>`).join('');
+const imgs=[['img3','Petit Baobab before and after'],['img4','Petit Baobab screen-free play'],['img6','Electric shaver ad'],['img7','AquaVlot drain service ad'],['img8','AquaVlot camera inspection ad']];
+document.getElementById('imgs').innerHTML=imgs.map(([f,a])=>`<img src="media/${f}.jpg" alt="${a}" loading="lazy">`).join('');
+}
+</script>
+</body>
+</html>
